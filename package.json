@@ -1,0 +1,41 @@
+{
+  "name": "opportunities-bulk-stage-move",
+  "version": "1.0.0",
+  "description": "CRM opportunities bulk stage move — idempotent, resumable background job",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/main.js",
+    "start:dev": "tsx watch src/main.ts",
+    "migrate": "tsx src/db/migrate.ts",
+    "seed:small": "tsx src/db/seed.ts --small",
+    "seed:full": "tsx src/db/seed.ts --full",
+    "test": "jest --runInBand --forceExit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@nestjs/common": "^11.2.15",
+    "@nestjs/core": "^11.2.15",
+    "@nestjs/platform-express": "^11.2.15",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@nestjs/testing": "^11.2.15",
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
